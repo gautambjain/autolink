@@ -1,0 +1,14 @@
+gautambjain-autolink:
+  admin:
+    add_button: Add keyword
+    delete_button: Delete
+    delete_confirm: "Delete the link for \"{keyword}\"?"
+    edit_button: Edit
+    empty_text: No keywords yet. Add one to start linking.
+    help_text: Matching words and phrases in posts become links that open in a new window. Matching ignores case. Reload the forum to see changes.
+    keyword_label: Keyword or phrase
+    link_label: URL
+    link_help: A full address starting with http:// or https://
+    modal_add_title: Add keyword
+    modal_edit_title: Edit keyword
+    save_button: Save

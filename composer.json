@@ -1,0 +1,25 @@
+{
+    "name": "gautambjain/autolink",
+    "description": "Turn configured keywords and phrases in posts into links.",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gautambjain\\Autolink\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Autolink",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-link",
+                "backgroundColor": "#2563eb",
+                "color": "#fff"
+            }
+        }
+    }
+}
